@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#8b5b2a" />
+  <meta name="description" content="Radhe Naam Sadhana Tracker" />
+  <link rel="stylesheet" href="./style.css" />
+  <title>Radhe Naam Sadhana Tracker</title>
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar card">
+      <div class="brand">
+        <div class="brand-icon">☸</div>
+        <div>
+          <h1>Radhe Naam Sadhana Tracker</h1>
+          <p>One second, one Naam</p>
+        </div>
+      </div>
+
+      <div class="topbar-actions">
+        <select id="themeSelect" class="select">
+          <option value="light">Light</option>
+          <option value="dark">Dark</option>
+          <option value="temple">Temple</option>
+          <option value="saffron">Saffron</option>
+        </select>
+      </div>
+    </header>
+
+    <main class="main-grid">
+      <section class="hero card">
+        <div class="hero-top">
+          <div class="progress-ring-wrap">
+            <div class="progress-ring" id="progressRing">
+              <span id="currentCount">0</span>
+            </div>
+          </div>
+
+          <div class="hero-info">
+            <div class="pill" id="statusBadge">Ready</div>
+            <h2 id="quoteText">राधे नाम ही सबसे बड़ा धन है।</h2>
+            <p class="hero-copy">
+              Current session <strong id="sessionCount">0</strong> /
+              <strong id="targetValue">2000</strong>
+            </p>
+
+            <div class="hero-controls">
+              <button id="startButton" class="primary">Start</button>
+              <button id="pauseButton" class="secondary">Pause</button>
+              <button id="resetButton" class="ghost">Reset Session</button>
+            </div>
+
+            <div class="hero-actions">
+              <button id="editTargetButton" class="ghost">Edit Target</button>
+              <button id="editDailyGoalButton" class="ghost">Edit Daily Goal</button>
+              <button id="editMasterGoalButton" class="ghost">Edit Master Goal</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="dashboard card">
+        <div class="section-head">
+          <h3>Dashboard</h3>
+        </div>
+        <div class="stats-grid">
+          <article class="stat-card">
+            <span class="label">Today's Naam</span>
+            <strong id="todayCountCard">0</strong>
+          </article>
+          <article class="stat-card">
+            <span class="label">Today's Goal</span>
+            <strong id="todayGoalCard">0</strong>
+          </article>
+          <article class="stat-card">
+            <span class="label">Lifetime Naam</span>
+            <strong id="lifetimeCard">0</strong>
+          </article>
+          <article class="stat-card">
+            <span class="label">Remaining</span>
+            <strong id="remainingCard">0</strong>
+          </article>
+          <article class="stat-card">
+            <span class="label">Current Session</span>
+            <strong id="sessionCard">0</strong>
+          </article>
+          <article class="stat-card">
+            <span class="label">Current Streak</span>
+            <strong id="streakCard">0</strong>
+          </article>
+          <article class="stat-card">
+            <span class="label">Best Day</span>
+            <strong id="bestDayCard">0</strong>
+          </article>
+          <article class="stat-card">
+            <span class="label">Average</span>
+            <strong id="averageCard">0</strong>
+          </article>
+        </div>
+      </section>
+
+      <section class="reports card">
+        <div class="section-head">
+          <h3>Statistics</h3>
+          <div class="tabs" id="reportTabs">
+            <button class="tab active" data-tab="daily">Daily</button>
+            <button class="tab" data-tab="weekly">Weekly</button>
+            <button class="tab" data-tab="monthly">Monthly</button>
+            <button class="tab" data-tab="yearly">Yearly</button>
+            <button class="tab" data-tab="lifetime">Lifetime</button>
+          </div>
+        </div>
+        <div id="reportContent"></div>
+      </section>
+
+      <section class="history card">
+        <div class="section-head">
+          <h3>History</h3>
+          <input id="historySearch" class="search" type="search" placeholder="Search by date, month, year, session" />
+        </div>
+        <div id="historyList"></div>
+      </section>
+    </main>
+  </div>
+
+  <script src="./script.js"></script>
+</body>
+</html>
